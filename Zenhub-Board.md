@@ -43,3 +43,7 @@ Son agrupaciones de temas comunes, como ser bug, performance, refinement_level_c
 * refinement_level_low: para indicar que que una iniciativa, epic, tarea o historia el ticket tiene una descripción burda
 * refinement_level_medium: para indicar que que una iniciativa, epic, tarea o historia ya tiene una descripción clara. Estos tickets son candidatos para un planning.
 * refinement_level_high: para indicar que una historia de usuario tiene descripción y tareas, o que una tarea ya tiene pasos claros. 
+
+**Bibliografía**
+* https://es.atlassian.com/agile/project-management/epics-stories-themes
+* http://diegoacosta.net/blog/2017/12/10/scrum-con-jira-relacion-entre-epicas-historias-y-tareas-tecnicas/
